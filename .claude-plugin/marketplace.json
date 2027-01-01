@@ -1,0 +1,17 @@
+{
+  "name": "multi-seo",
+  "owner": {
+    "name": "Lumman",
+    "url": "https://lumman.co"
+  },
+  "metadata": {
+    "description": "The Multi SEO plugin for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "multi-seo",
+      "source": "./",
+      "description": "SEO and AI visibility for all your sites: Google, Bing, ChatGPT, Claude, Perplexity, Brave, Parallel"
+    }
+  ]
+}

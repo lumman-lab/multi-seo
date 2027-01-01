@@ -1,0 +1,26 @@
+{
+  "name": "multi-seo",
+  "displayName": "Multi SEO",
+  "version": "1.0.0",
+  "description": "SEO and AI visibility for all your sites: Google, Bing, ChatGPT, Claude, Perplexity, Brave, Parallel",
+  "author": {
+    "name": "Lumman"
+  },
+  "homepage": "https://lumman.co/mcp/multi-seo",
+  "repository": "https://github.com/lumman-lab/multi-seo",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "google-search-console",
+    "google-analytics",
+    "ga4",
+    "bing-webmaster-tools",
+    "search-traffic",
+    "ai-overviews",
+    "ai-visibility",
+    "sitemap",
+    "crawlers",
+    "multiple-sites"
+  ],
+  "logo": ".claude-plugin/icon.png"
+}

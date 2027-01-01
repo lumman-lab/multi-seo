@@ -1,0 +1,14 @@
+{
+  "name": "multi-seo",
+  "version": "1.0.0",
+  "description": "SEO and AI visibility for all your sites: Google, Bing, ChatGPT, Claude, Perplexity, Brave, Parallel",
+  "mcpServers": {
+    "multi-seo": {
+      "type": "http",
+      "url": "https://seo.lumman.co/mcp",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}

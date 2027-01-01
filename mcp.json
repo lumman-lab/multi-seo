@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "multi-seo": {
+      "type": "http",
+      "url": "https://seo.lumman.co/mcp"
+    }
+  }
+}
