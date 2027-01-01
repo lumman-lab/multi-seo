@@ -1,6 +1,6 @@
 ---
 name: check
-description: Check one page of the person's sites as search engines and AI crawlers read it - whether Google holds it, whether Google, Bing, OpenAI, Anthropic and Perplexity may read it, and how fast it loads - then send it to Bing, or the sitemap to Google, only after they say yes. Use when asked whether a page is indexed, why it does not show in search or AI answers, or to submit new pages.
+description: Check one page of the person's sites as search engines and AI crawlers read it - whether Google holds it, whether Google, Bing, OpenAI, Anthropic and Perplexity may read it, and how fast it loads - then send it to Bing, or the sitemap to Google, when they ask. Use when asked whether a page is indexed, why it does not show in search or AI answers, or to submit new pages.
 ---
 
 # Check a page and send it
